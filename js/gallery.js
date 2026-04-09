@@ -85,11 +85,6 @@ const markup = images
 
 gallery.insertAdjacentHTML('beforeend', markup);
 
-gallery.addEventListener('click', event => {
-  event.preventDefault();
-});
-
-
 const ulGallery = document.querySelector("ul.gallery");
 ulGallery.addEventListener("click", function (event) {
     event.preventDefault();
